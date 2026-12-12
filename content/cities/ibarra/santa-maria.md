@@ -1,5 +1,5 @@
 ---
-title: "Santa MAria"
+title: "Santa María"
 url: /ibarra/santa-maria/
 shop: supermercado
 ---

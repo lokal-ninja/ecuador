@@ -1,5 +1,5 @@
 ---
-title: "Viveres Mallito"
+title: "Víveres Mallito"
 url: /riobamba/viveres-mallito/
 shop: comodidad
 ---

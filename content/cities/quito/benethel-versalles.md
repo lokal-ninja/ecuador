@@ -1,5 +1,5 @@
 ---
 title: "Benethel"
-url: /quito/benethel-avenida-solanda/
+url: /quito/benethel-versalles/
 shop: general
 ---
